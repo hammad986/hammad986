@@ -26,6 +26,7 @@ Building practical AI systems across Machine Learning, Generative AI, RAG,<br/>a
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hammad986.me-8B5CF6?style=for-the-badge&logo=safari&logoColor=white)](https://hammad986.me)
+[![PaperPlanePDF](https://img.shields.io/badge/PaperPlanePDF-Advanced_PDF_Editor-6366F1?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://paperplanepdf.me)
 [![Aetherion Labs](https://img.shields.io/badge/Aetherion_Labs-aetherionlabs.qzz.io-6366F1?style=for-the-badge&logo=safari&logoColor=white)](https://aetherionlabs.qzz.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hammad986-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hammad986/)
 [![Instagram](https://img.shields.io/badge/Instagram-mud_.hammad-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mud_.hammad/)
@@ -44,6 +45,8 @@ Building practical AI systems across Machine Learning, Generative AI, RAG,<br/>a
 > My interests span **Generative AI, Retrieval-Augmented Generation (RAG), agentic and autonomous AI systems, AI engineering, and AI infrastructure**. I learn by building — shipping real-world tools like video intelligence systems, RAG pipelines, LLM-powered CLIs, and multi-agent automation platforms rather than stopping at theory.
 >
 > Currently moving deeper into **advanced AI / Generative AI engineering**.
+>
+> I'm also the founder of [**PaperPlanePDF.me**](https://paperplanepdf.me), an advanced PDF editor that's free to use without signing in. Some advanced features require an account and include 10 free daily OCR/AI uses.
 
 <br/>
 
@@ -142,6 +145,7 @@ Building practical AI systems across Machine Learning, Generative AI, RAG,<br/>a
 
 | Project | Description | Stack |
 |---|---|---|
+| 📄 [**PaperPlanePDF.me**](https://paperplanepdf.me) | Advanced online PDF editor with free use without signing in; some advanced features require an account, with 10 free daily OCR/AI uses. | PDF Tools · OCR · AI |
 | 🎬 [**Advanced Video QA System**](https://github.com/hammad986/advanced-Video-QA-System) *(Desktop App)* | Local-first AI Video Intelligence Workbench (Desktop App Version) — Faster-Whisper transcripts, semantic search, evidence-grounded Q&A, and FAISS retrieval for research. | Python · Whisper · FAISS |
 | 🌐 [**Video QA RAG**](https://github.com/hammad986/video-qa-RAG) *(Web / Space)* | Cloud/Web Version of Video QA — lightweight evidence-based video question answering deployed online for quick browser access. | Python · RAG · HuggingFace |
 | 🎙️ [**Video Transcriber**](https://github.com/hammad986/video-transcriber) | Converts video / YouTube audio into exact text using Faster-Whisper — accurate speech-to-text extraction without AI modifications. | Python · Faster-Whisper · Streamlit |
@@ -278,6 +282,8 @@ Building practical AI systems across Machine Learning, Generative AI, RAG,<br/>a
 &nbsp;
 <a rel="me" href="https://hammad986.dpdns.org"><img src="https://img.shields.io/badge/Portfolio-hammad986.dpdns.org-8B5CF6?style=for-the-badge&logo=safari&logoColor=white" alt="Personal portfolio website"/></a>
 &nbsp;
+<a rel="me" href="https://paperplanepdf.me"><img src="https://img.shields.io/badge/PaperPlanePDF-Advanced_PDF_Editor-6366F1?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="PaperPlanePDF advanced PDF editor"/></a>
+&nbsp;
 <a rel="me" href="https://aetherionlabs.qzz.io"><img src="https://img.shields.io/badge/Aetherion_Labs-aetherionlabs.qzz.io-6366F1?style=for-the-badge&logo=safari&logoColor=white" alt="Aetherion Labs AI project website"/></a>
 &nbsp;
 <a href="mailto:mdhammad2906@gmail.com"><img src="https://img.shields.io/badge/Email-mdhammad2906%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email address"/></a>
@@ -293,6 +299,7 @@ Building practical AI systems across Machine Learning, Generative AI, RAG,<br/>a
 | 💼 **LinkedIn** | [linkedin.com/in/hammad986](https://www.linkedin.com/in/hammad986/) | Professional Network, Engineering & AI Project Updates |
 | 🐙 **GitHub** | [github.com/hammad986](https://github.com/hammad986) | Production AI Systems, Agentic Workflows & Open Source |
 | 🌐 **Portfolio** | [hammad986.me](https://hammad986.me) | Live Interactive Demos, Verified Credentials & Experience |
+| 📄 **PaperPlanePDF** | [paperplanepdf.me](https://paperplanepdf.me) | Free online PDF editing; account required for some advanced features |
 | 📸 **Instagram** | [@mud_.hammad](https://www.instagram.com/mud_.hammad/) | Personal & Developer Behind-the-Scenes |
 
 <br/>
